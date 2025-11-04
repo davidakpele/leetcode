@@ -23,7 +23,7 @@ The solutions are organized by problem number and can be found in the `solutions
 1. Clone the repository:
 
 ```sh
-git clone git@github.com:trinhminhtriet/leetcode.git
+git clone git@github.com:davidakpele/leetcode.git
 ```
 
 2. Navigate to the `solutions` directory:
